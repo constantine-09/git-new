@@ -1,3 +1,6 @@
 testing git hello
 adding more lines
 adding one more line
+
+new text text
+lines more lines
